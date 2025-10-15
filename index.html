@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los Ciudadanos y la Constitución Nacional</title>
+  <style>
+    /* ---------- ESTILOS GENERALES ---------- */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom right, #e3f2fd, #ffffff);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(90deg, #0099ff, #007bff);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      width: 100%;
+      font-size: 1.8em;
+      font-weight: 600;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ---------- MENÚ CENTRAL ---------- */
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 40px 0 20px;
+      gap: 20px;
+      width: 90%;
+      max-width: 500px;
+    }
+
+    nav button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 15px;
+      padding: 18px 25px;
+      font-size: 1.2em;
+      font-weight: 500;
+      width: 100%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    nav button:hover {
+      background-color: #005ecb;
+      transform: scale(1.03);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ---------- CONTENIDO DESPLEGABLE ---------- */
+    section {
+      margin: 20px auto 60px;
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      max-width: 700px;
+      width: 90%;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .contenido {
+      display: none;
+      animation: fade 0.5s ease;
+      line-height: 1.7;
+    }
+
+    section h2 {
+      color: #007bff;
+      margin-top: 0;
+    }
+
+    a {
+      color: #007bff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fade {
+      from {opacity: 0; transform: translateY(10px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ---------- PIE DE PÁGINA ---------- */
+    footer {
+      text-align: center;
+      padding: 15px;
+      width: 100%;
+      background-color: #e3f2fd;
+      color: #333;
+      font-size: 0.9em;
+    }
+
+    /* ---------- RESPONSIVE (celulares y tablets) ---------- */
+    @media (max-width: 768px) {
+      header {
+        font-size: 1.5em;
+        padding: 25px 10px;
+      }
+
+      nav button {
+        font-size: 1em;
+        padding: 16px 20px;
+        border-radius: 12px;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        gap: 15px;
+      }
+
+      nav button {
+        font-size: 0.95em;
+        padding: 14px 15px;
+      }
+
+      header {
+        font-size: 1.3em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Los Ciudadanos y la Constitución Nacional
+  </header>
+
+  <nav>
+    <button onclick="mostrar('historia')">📜 Historia</button>
+    <button onclick="mostrar('constitucion')">📘 Constitución Nacional</button>
+    <button onclick="mostrar('derechos')">⚖️ Derechos</button>
+    <button onclick="mostrar('obligaciones')">🤝 Obligaciones</button>
+    <button onclick="mostrar('garantias')">🛡️ Garantías</button>
+  </nav>
+
+  <section>
+    <div id="historia" class="contenido">
+      <h2>Historia del Nacimiento de la Constitución Nacional (1853)</h2>
+      <p>La Constitución Nacional Argentina fue creada en 1853 en la ciudad de Santa Fe, 
+      para organizar el país luego de años de conflictos. Se inspiró en las ideas de libertad, 
+      igualdad y justicia, tomando como ejemplo la Constitución de Estados Unidos.</p>
+    </div>
+
+    <div id="constitucion" class="contenido">
+      <h2>Constitución Nacional (PDF)</h2>
+      <p>Podés leer o descargar la Constitución completa desde el siguiente enlace:</p>
+      <p><a href="https://www.argentina.gob.ar/sites/default/files/constitucion-nacional-argentina.pdf" target="_blank">📘 Ver Constitución Nacional (PDF)</a></p>
+    </div>
+
+    <div id="derechos" class="contenido">
+      <h2>¿Cuáles son tus Derechos?</h2>
+      <p>Los derechos son libertades y beneficios que todas las personas tienen por el solo hecho de serlo. 
+      Algunos ejemplos son el derecho a la educación, al trabajo, a la salud, a expresarse libremente y 
+      a vivir en igualdad ante la ley.</p>
+    </div>
+
+    <div id="obligaciones" class="contenido">
+      <h2>¿Cuáles son tus Obligaciones?</h2>
+      <p>Como ciudadanos también tenemos deberes: cumplir las leyes, respetar a los demás, cuidar el ambiente, 
+      trabajar, educarse y participar en la vida democrática del país.</p>
+    </div>
+
+    <div id="garantias" class="contenido">
+      <h2>¿Cuáles son tus Garantías Constitucionales?</h2>
+      <p>Las garantías constitucionales son mecanismos que protegen tus derechos. 
+      Por ejemplo: el hábeas corpus, el amparo y el derecho a la defensa en juicio. 
+      Estas herramientas aseguran que nadie pueda ser privado injustamente de sus derechos.</p>
+    </div>
+  </section>
+
+  <footer>
+    Trabajo escolar - Ciencias Sociales © 2025
+  </footer>
+
+  <script>
+    function mostrar(id) {
+      const secciones = document.querySelectorAll('.contenido');
+      secciones.forEach(s => {
+        if (s.id === id) {
+          s.style.display = (s.style.display === 'block') ? 'none' : 'block';
+        } else {
+          s.style.display = 'none';
+        }
+      });
+      window.scrollTo({ top: document.querySelector('section').offsetTop, behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
